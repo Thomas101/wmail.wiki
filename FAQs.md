@@ -1,6 +1,3 @@
-# Welcome to the FAQs
-Here are some answers to the frequently asked questions about WMail
-
 ## Chrome Extensions
 WMail is built on Chromium. Unfortunately the support that Google Chrome has for extensions is not available in Chromium. Technically it is possible to add support for extensions in WMail but being able to provide blanket support for one that you can download from the Chrome Web Store is a huge undertaking.
 
