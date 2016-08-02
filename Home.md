@@ -10,3 +10,5 @@ My name is Thomas Beverley and I started Wmail because I felt that Gmail and Goo
 If you want to support the development of Wmail one of the best ways is to share it and tell everyone else how amazing it is. You can [Contribute](Contributing) to the project and help to make it even better. I work on this project in my spare time so the more help I can get the better it will be!
 
 If you want to [buy me a beer](https://www.paypal.me/ThomasBeverley) you can through Paypal 🍺🍺
+
+[Contact me](https://docs.google.com/forms/d/e/1FAIpQLSfbuoJlMKSxHwtJwYY6ZR0KL2dvWfyx5AODqHMEgWVO2wDrGw/viewform)
