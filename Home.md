@@ -2,6 +2,8 @@
 
 [OSX Install Instructions](Installing on OSX)
 
+[FAQs](FAQs)
+
 [Contributing](Contributing)
 
 [Contact me](https://docs.google.com/forms/d/e/1FAIpQLSfbuoJlMKSxHwtJwYY6ZR0KL2dvWfyx5AODqHMEgWVO2wDrGw/viewform)
