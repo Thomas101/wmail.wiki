@@ -1,7 +1,5 @@
 # Welcome to WMail
 
-[OSX Install Instructions](Installing on OSX)
-
 [FAQs](FAQs)
 
 [Contributing](Contributing)
