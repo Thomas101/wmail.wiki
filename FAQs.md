@@ -11,3 +11,13 @@ The app needs to be signed to do this. Take a look at why I haven't signed it
 
 ## Why doesn't WMail support auto-updating?
 The app needs to be signed to do this. Take a look at why I haven't signed it
+
+## Can I launch the app at login?
+Starting from version 1.3.8 you can!
+* **OSX** Simply navigate to settings and choose your `Open at Login` mode from the dropdown
+* **Linux** Place a small shell script in `/etc/init.d/` to launch WMail. If you want to start in the background pass the `--hidden` argument
+* **Windows** Place a shortcut to WMail in the `startup` folder within your start menu. If you want to start in the background pass the `--hidden` argument
+
+## Command line arguments
+Starting from version 1.3.8 WMail will respond to command line arguments...
+* `--hidden` start WMail with the main hidden `./WMail --hidden`
