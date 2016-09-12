@@ -18,3 +18,6 @@ Starting from version 1.3.8 WMail will respond to command line arguments...
 
 ## Yubico Security Key Support
 WMail does support Google two factor authentication however it's unable to support authentication with Yubico Security keys at this time. For more technical information on why, there's some information about this [on electron](https://github.com/electron/electron/issues/3226). If you use a Yubico security key, choose `Try another way to sign in` when prompted to use your key
+
+## Blank pages on Linux
+Some users have reported blank sign in pages and blank mailbox windows when using certain hardware and software combinations on Linux. If you are experiencing this you can try toggling the `Disable GPU blacklist` setting which can be found in the settings screen under advanced. After changing this setting you'll need to restart WMail
