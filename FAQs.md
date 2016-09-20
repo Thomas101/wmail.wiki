@@ -22,7 +22,7 @@ WMail does support Google two factor authentication however it's unable to suppo
 ## Blank pages on Linux
 Some users have reported blank sign in pages and blank mailbox windows when using certain hardware and software combinations on Linux. If you are experiencing this you can try toggling the `Disable GPU blacklist` setting which can be found in the settings screen under advanced. After changing this setting you'll need to restart WMail
 
-## I have to sign in every time I launch WMail
+## I have to sign in everytime I launch WMail
 If your Google account is a Google Apps for Work or Education account your organisation might be using a SAML provider to authenticate you. Depending on how they've implemented this your account cookies might not be automatically persisted which is why you get signed out. To help with this try these steps.
 
 * Add your account
