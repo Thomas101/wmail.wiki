@@ -31,3 +31,12 @@ If your Google account is a Google Apps for Work or Education account your organ
 * Continuing using WMail normally and next time you'll remain signed in
 
 *Added in WMail 1.3.9*
+
+## Where does WMail store user settings and data?
+* OSX
+ * `~/Library/Application Support/wmail/` e.g. `/Users/john/Library/Application Support/wmail/`
+* Windows
+ * `C:\Users\<User>\AppData\Roaming\wmail\` e.g. `C:\Users\John Doe\AppData\Roaming\wmail\`
+ * `C:\Users\<User>\AppData\Local\wmail\` e.g. `C:\Users\John Doe\AppData\Local\wmail\`
+* Linux
+ * `~/.local/share/wmail/` e.g. `/home/john/.local/share/wmail/`
