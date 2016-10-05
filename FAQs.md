@@ -40,3 +40,10 @@ If your Google account is a Google Apps for Work or Education account your organ
  * `C:\Users\<User>\AppData\Local\wmail\` e.g. `C:\Users\John Doe\AppData\Local\wmail\`
 * Linux
  * `~/.local/share/wmail/` e.g. `/home/john/.local/share/wmail/`
+
+## Offline support
+When thinking about a traditional email client such as Thunderbird, Outlook or Mac Mail, it's quite natural to head offline, queue up a bunch of emails to send and wait until you get back online. These email clients use well standardised protocols such as `POP` and `IMAP` to achieve this and are really great at what they do.
+
+WMail does things in a completely different way. WMail provides a window to the web clients that Google has put so much hard work into (in much the same way Chrome and Firefox does). WMail also adds some sugar and platform integration around unread counts and notifications to make it feel more like a traditional email client.
+
+Taking the two very different implementation methods into account lets swing back to the key question. Could offline support be added to WMail? Technically yes but there's a big clause here. No matter which way you look at adding offline support the effort required is probably going to need a dedicated team of developers. To change the Gmail and Inbox clients that Google have written to support this would either require reimplementing them or heavily (and I mean really heavily) patching them. Adding `POP` or `IMAP` support will require an entire new tech stack, UI and is basically a coding exercise in rewriting the well established traditional clients. Supporting the [Gmail Offline Chrome App](https://chrome.google.com/webstore/detail/gmail-offline/ejidjjhkpiempkbhmpbfngldlkglhimk?hl=en) could be an achievable feat but seeing that Google are [killing Chrome Apps](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html) and the extension hasn't been updated since 2013, adding support for this will undoubtedly result in support being removed sometime in the near future.
