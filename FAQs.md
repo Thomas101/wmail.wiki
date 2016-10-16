@@ -30,6 +30,8 @@ If your Google account is a Google Apps for Work or Education account your organ
 * Select the account that wont stay signed in and then toggle the `Artificially Persist Cookies` option to be on
 * Continuing using WMail normally and next time you'll remain signed in
 
+When you Artificially Persist your account cookies, you'll still find that you get logged out periodically. If your sign-in provider does not provide a link back to the sign in page, you can right click on your account icon and choose `Re-Authenticate`
+
 *Added in WMail 1.3.9*
 
 ## Where does WMail store user settings and data?
