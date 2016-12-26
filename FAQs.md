@@ -13,8 +13,9 @@ The app needs to be signed to do this. Take a look at why I haven't signed it
 The app needs to be signed to do this. Take a look at why I haven't signed it
 
 ## Command line arguments
-Starting from version 1.3.8 WMail will respond to command line arguments...
-* `--hidden` start WMail with the main hidden `./WMail --hidden`
+WMail will respond to command line arguments...
+* `--hidden` (1.3.8+) start WMail with the main hidden Example: `./WMail --hidden`
+* `--mailto=mailto:user@email.com` (2.0.8+) parses the mailto url and starts composing to the given user. Also works without the `--mailto=` prefix. Example: `./WMail --mailto=mailto:user@email.com` or `./WMail mailto:user@email.com`
 
 ## Yubico Security Key Support
 WMail does support Google two factor authentication however it's unable to support authentication with Yubico Security keys at this time. For more technical information on why, there's some information about this [on electron](https://github.com/electron/electron/issues/3226). If you use a Yubico security key, choose `Try another way to sign in` when prompted to use your key
