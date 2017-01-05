@@ -1,5 +1,10 @@
-Feeling brave and want to build from source? Here's what you need to do
+Feeling brave and want to build from source? Here's how to get started
 
+### Requirements
+* Node 6+
+
+
+### Google Setup
 Firstly you need to get an OAuth client ID and secret from Google.
 Visit https://console.developers.google.com to get started.
 You'll need to [setup your OAuth Client ID](https://console.developers.google.com/apis/credentials) and enable the [Gmail](https://console.developers.google.com/apis/api/gmail/overview), [Google+](https://console.developers.google.com/apis/api/plus/overview) and [Identity Toolkit](https://console.developers.google.com/apis/api/identitytoolkit/overview) APIs.
@@ -21,6 +26,7 @@ module.exports = Object.freeze({
 })
 ```
 
+### Building
 Then run the following...
 
 ```
@@ -33,7 +39,6 @@ npm start
 
 To package builds. (Note packaging osx builds can only be done from osx)
 ```
-brew install msitools
 npm install
 npm rebuild
 npm run-script package
