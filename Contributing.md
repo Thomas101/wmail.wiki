@@ -8,6 +8,3 @@ Want to code a feature? Think you can improve some documentation? Want to design
 
 * **Code** If you're a dab-hand at coding, clone the repository and issue a merge request.
 * **Documentation / other** Raise an issue on the [issues page](https://github.com/Thomas101/wmail/issues) with how you'd like to help. It would be great to hear from you :+1: 
-
-## Really loving WMail?
-If you're really loving WMail and want to make a donation you can [buy me a beer](https://www.paypal.me/ThomasBeverley) by making a donation through Paypal
